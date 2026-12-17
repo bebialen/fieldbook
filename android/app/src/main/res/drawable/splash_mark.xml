@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The transparent margin keeps the entire pin inside Android's circular mask. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="288dp" android:height="288dp"
+    android:viewportWidth="144" android:viewportHeight="144">
+    <group android:translateX="40" android:translateY="40">
+        <path android:fillColor="#D8E9B8"
+            android:pathData="M32,2 C17,2 6,13 6,28 C6,43 21,55 29,61 Q32,63 35,61 C43,55 58,43 58,28 C58,13 47,2 32,2 Z" />
+        <path android:strokeColor="@color/splash_forest" android:strokeWidth="6.5"
+            android:strokeLineCap="round" android:strokeLineJoin="round"
+            android:pathData="M20,28 L28,36 L44,19" />
+    </group>
+</vector>
